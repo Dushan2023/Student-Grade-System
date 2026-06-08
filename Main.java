@@ -93,3 +93,20 @@ public class Main {
 
         System.out.println("Student Not Found");
     }
+	
+	public static void averageMarks(){
+           int x ;
+        if(students.size()==0){
+            System.out.println("No Students");
+            return;
+        }
+
+        double total = 0;
+
+        for(Student s : students){
+            total += s.getMarks();
+        }
+
+        System.out.println("Average = " + total/students.size());
+    }
+}
