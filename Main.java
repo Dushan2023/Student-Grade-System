@@ -110,3 +110,5 @@ public class Main {
         System.out.println("Average = " + total/students.size());
     }
 }
+
+// I finished this project 
